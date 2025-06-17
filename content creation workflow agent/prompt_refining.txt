@@ -1,0 +1,13 @@
+In the initial cycle of evaluation metrics we can see that the "research quality" component scored very low (4/10). We shall apply the prompt engineering techniques to improve that particular prompt, to increase the score.
+
+current prompt: Research the topic '{state['topic']}' and list important points as bullets.
+
+after prompt engineering: You are a knowledgable researcher. Research the topic in detail '{state['topic']}' and list important points as bullets. Explain the techincal jargons wherever needed. Also cite your siurces wherever possible.
+
+prompt engineering features added:
+-> role assignment
+-> clarity and specificity in instructions
+-> explaining jargons
+-> citations request
+
+after implementing the new prompt, the evaluation metrics had a significant increase. (7/10)
