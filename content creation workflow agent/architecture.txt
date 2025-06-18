@@ -1,0 +1,17 @@
+architecture flow:
+
+1) The get_topic node gets the user input of the article topic needed.
+
+2) research node prompts gemini llm to automatically research about that particular topic.
+
+3) then the generate_outline node creates an outline from the researched topic.
+
+4) approve_outline node takes in human input if they afree or disgaree wit the generated outline.
+
+5) If disagreed, the node repeats itself
+
+6) If agreed, generate_draft node is called to make a rough draft.
+
+7) then the manual_feedback node takes in textual human feedback.
+
+8) the polish_draft node returns the final draft incorporating the human feedback.
