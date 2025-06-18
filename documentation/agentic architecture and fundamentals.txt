@@ -1,0 +1,101 @@
+1. Agentic Architecture & Fundamentals
+
+Ai agent- performs tasks on its own on behalf of the user.
+
+Its like a smart assistant that can automate tasks.
+
+Ai agents can:
+-> make decisions 
+-> solve problems step by step
+-> call tools like apis databases etc
+-> automate tasks and manage workflows
+
+Llms form the main part of an ai agent, but it also includes tools, real time data and stored memory.
+
+3 key staged of an ai agent:
+
+Goal initialistation and planning: user gives the main goal and the agent creates a plan by breaking it into smaller tasks
+Reasoning using tools: it looks up info from other sources by web searching, external datavses, api’s etc. it includes the complete research phase
+Learning and reflection: it remembers the past interactions, it also takes in human or llm feedback. It iteratively refines the output based on the feedback
+
+Unlike traditional ai, ai agents dont just give answers…they perform actions, learn from past mistakes and takes decisions.
+
+
+Perception and input handling:
+
+This helps the agent take in the input and process it in order to understand the world around.
+It takes in raw data like:
+-> user messages
+-> api response
+-> sensor data
+
+Agents use nlp for text, stt for voice, computer vision for images/videos
+
+Planning and task decomposition:
+
+The agent breaks down the bigger tasks to smaller ones. Then it maps out step by step plans.
+
+For a multi-agent system, the agents may coordinate or negotiate who does what.
+
+Reasoning and decision-making:
+
+It helps the agent think and choose the best response. Evaluation is done based on the logic, probabilities, goals and experience.
+
+Types of reasoning:
+Rule based
+Probabilistic
+Utility based
+Goal-based
+
+Modern methods:
+ReAct
+ReWOO
+Chain of thought logic
+
+Memory:
+Remember all the previous convo and interaction. It helps maintain context during interactions
+
+Action and tool calling:
+
+Once the decision is made, it calls externals like apis…it helps fetch real-time data and automate workflows
+
+Communication:
+
+It used nlg-natural language generation to talk to users. It also communicates between other agents in an multi-agent system.
+
+Learning and adaptation
+
+The agent improves overtime using the user feedback. It follows an iterative refinement process.
+
+Types of agentic framework:
+->reactive architecture: it give an immediate action for the input, so its like reflex based. It has no memory or planning
+
+-> deliberative architecture: it thinks, plans then responds. So it is very goal oriented and makes informed decisions.
+
+-> cognitive architecture: it mimics human like thought processes. It includes context, perception, memory,  reasoning and logic.
+
+->bdi: belief, desire, intention. It mainly focuses on logic based reasoning
+
+
+React→ reasoning and acting
+
+React agents:
+They think out loud showing their thought process
+They perform actions like tool calling
+They observe results
+They adjust and adapt their behaviour
+
+Thought → action → observation
+
+What exactly is tool calling?
+It is the ability of an ai model to interact with external tools like api’s and databases.
+It helps in overcoming the limitations of a static pre-trained llm.
+By tool calling llms get e]access to live and real time info.
+
+How tool calling works:
+Recognise need for tool
+Select the tool
+Construct and send query
+Receive and process response
+Present output
+Refine search
