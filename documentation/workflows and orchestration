@@ -1,0 +1,57 @@
+2) workflow and orchestration
+
+What is an agent orchestration?
+It is like a coordination of multiple specialised ai agents within a system. They have shared goals.
+
+So basically an orchestrator is centralised manager that assigns tasks to the individual agents respectively
+
+A multi-agent system can work, with or without an orchestrator.
+
+But orchetsration is always recommended.
+
+Type of orchestration:
+-> centralised: 1 orchestrator controls all
+-> decentralised: all work collaboratively
+-> hierarchical: follows a tier system of agents
+-> federated: independent agents work together but data privacy is maintained.
+
+Steps in agent orchestration:
+
+1. Assessment Planning
+
+2. Agent Selection
+
+3. Framework Implementation
+
+4. Agent Assignment
+
+5. Workflow Coordination
+
+6. Context/Data Sharing
+
+7. Continuous Learning
+
+
+
+Orchestration may cause:
+-> coordination issues
+-> scalability issues
+-> Decision complexity
+
+Agentic system pattern-> workflows
+
+Prompt chaining:
+Sequential calls where the previous output and next input are linked
+
+Parallelization:
+When tasks can be broken into subtasks that can be run simultaneously
+
+Routing:
+It basically includes input classification. It directs the input to a particular prompt or task after classification.
+
+Orchestrator-worker:
+Centrals orchestrator breaks down the tasks and  respectively assigns to each agent
+
+Evaluator-optimiser
+A loop which has 2 llms, one generates and the other evaluates its performance.
+ 
