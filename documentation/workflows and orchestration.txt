@@ -31,8 +31,6 @@ Steps in agent orchestration:
 
 7. Continuous Learning
 
-
-
 Orchestration may cause:
 -> coordination issues
 -> scalability issues
