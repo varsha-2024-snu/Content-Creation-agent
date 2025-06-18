@@ -1,0 +1,26 @@
+3) agent evaluation:
+
+The agented is evaluated and judged based on its ability to execute tasks correctly, algnment with user intent and effectiveness of output.
+
+Agents must be:
+-> functionally reliable
+-> efficient and cost effective
+-> ethical
+-> safe
+
+Process of evaluation:
+
+Define evaluation goals and metrics: defining the final output to be achieved by the agent.
+Collect data nd prepare for testing: building workflows and using realistic datasets
+Testing: running the agent across various test cases. Using llm as a judge for scoring.
+Analysing results
+Optimise and iterate: redesign the prompt and rerunning the code.
+
+Llm as a judge: an llm evaluating another llm’s output.
+
+Mastra eval- Mode assessment and scoring with task relevant attributes. 
+It is an automated, structured evaluation framework for multi-step agentic workflows. Like rag or chain of thought reasoning.
+
+Textual eval- this type of evaluation is based only in the final textual output of the agent. It is the simplest form of eval.
+
+Custom eval- it allows developers to define their own criteria for evaluation. Like scoring rules, success conditions etc.
