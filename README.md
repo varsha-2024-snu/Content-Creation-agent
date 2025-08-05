@@ -1,4 +1,4 @@
-# Content Creation Agent — Crayon'D GenAI Cohort (Week 3)
+# Content Creation Agent
 
 This project is a Content Creation Agent built using langchaina nd langraph frameworks. It autonomously researches, outlines, drafts, and reviews content through a structured pipeline involving agent workflows and evaluation checkpoints.
 
