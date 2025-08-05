@@ -1,23 +1,35 @@
-# 🧠 Week 3: Content Creation Agent – Crayon'D GenAI Cohort
+# Content Creation Agent — Crayon'D GenAI Cohort (Week 3)
 
-This is the Week 3 implementation of the Crayon'D GenAI Cohort.
+This project is a Content Creation Agent built using langchaina nd langraph frameworks. It autonomously researches, outlines, drafts, and reviews content through a structured pipeline involving agent workflows and evaluation checkpoints.
 
-## 📝 Task Overview
+## Features
 
-Build an intelligent **Content Creation Agent** that autonomously researches, outlines, drafts, and reviews articles through a multi-step agentic workflow with human-in-the-loop checkpoints and LLM-as-Judge evaluation.
+- Research Agent: Fetches and summarizes relevant information on a given topic.
+- Outline Agent: Structures key ideas into a coherent outline.
+- Drafting Agent: Converts the outline into a full draft using an LLM.
+- Review Agent: Reviews the draft with LLM-as-Judge modules.
+- Human-in-the-loop (HITL) support: Manual intervention/approval where needed.
 
-## 📂 Files
+## Tech Stack
 
-- `workflow_new.ipynb`: Implementation of the full workflow with explanations.
+- LangGraph for agent workflows
+- Gemini API for content generation
+- Python for orchestration
+- LLM-as-Judge for output evaluation
 
-## 🎥 Demo Video
+## How to Run
 
-Watch the demo here:  
-[🔗 Click to view](https://drive.google.com/file/d/1W6H0whKY5WKFREehHOImhKxBDUDL55A5/view?usp=sharing)  
-*I couldn’t push the video file to GitHub even after using Git LFS, hence the Google Drive link.*
+```bash
+# 1. Clone the repo
+git clone https://github.com/your-username/content-creation-agent.git
+cd content-creation-agent
 
-## 📚 References
+# 2. (Optional) Create a virtual environment
+python -m venv .venv
+source .venv/bin/activate   # For Windows: .venv\Scripts\activate
 
-- [LLM-as-Judge Guide – LangChain](https://docs.smith.langchain.com/evaluation/how_to_guides/llm_as_judge)
-- [LangGraph Concepts](https://langchain-ai.github.io/langgraph/concepts/low_level/)
-- [LangGraph Agentic Workflows – YouTube](https://youtu.be/kkPLE0O-c2Y)
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Run the pipeline
+python main.py
